@@ -87,7 +87,7 @@ botaoConfirmar.addEventListener('click', (event)=>{ //evento para o clique do bo
     } else { // else = login
         signInWithEmailAndPassword(auth, email, password) //loga um usuário de acordo com o email e senha
           .then((userCredencial)=>{
-              window.location.href='perfil.html';  // envia o usurio para o perfil
+              window.location.href='../perfil/perfil.html';  // envia o usurio para o perfil
           })
           .catch((error)=>{
             mostrarMensagem("E-mail ou senha incorretos!");

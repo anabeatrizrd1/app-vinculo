@@ -119,3 +119,10 @@ button {
     cursor: pointer;
     white-space: nowrap; 
 }
+
+.sairConta {
+    color: #ff6347;
+    font-size: 12px;
+    font-family: "telex", sans-serif; 
+    display: none;
+}
