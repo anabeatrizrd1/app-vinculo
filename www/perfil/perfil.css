@@ -137,3 +137,19 @@ button {
     font-size: 12px;
     font-family: "telex", sans-serif; 
 }
+
+#avisoPerfil {
+    font-size: 14px;
+    margin: 8px 0;
+    text-align: center;
+    display: block;
+    width: 100%;
+}
+
+.aviso-erro {
+    color: #d93025;
+}
+
+.aviso-sucesso {
+    color: #188038;
+}
