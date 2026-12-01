@@ -100,6 +100,11 @@ salvar.addEventListener("click", async (event) => {
     }
 });
 
+geral.addEventListener("click", async (event) => {
+    event.preventDefault();
+    window.location.href='../feed/feed.html';
+});
+
 
 
 
