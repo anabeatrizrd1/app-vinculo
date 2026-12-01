@@ -78,6 +78,18 @@ input {
     background-color: #d3d3d3;
 }
 
+textarea {
+    width: 100%; /* espaço na tela */
+    height: 42px; /* Altura H */
+    margin: 5px 0;
+    padding: 10px 10px; /* Espaçamento interno (topo/baixo e esquerda/direita) */
+    border-radius: 10px; /* Arredondamento */
+    border: none;
+    outline: none;
+    background-color: #d3d3d3; 
+    resize: none;
+}
+
 #sobre {
     height: 81px;
 }
@@ -124,5 +136,4 @@ button {
     color: #ff6347;
     font-size: 12px;
     font-family: "telex", sans-serif; 
-    display: none;
 }

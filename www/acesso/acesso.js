@@ -67,10 +67,10 @@ botaoConfirmar.addEventListener('click', (event)=>{ //evento para o clique do bo
                     email: email,
                 };
                 mostrarMensagem('Cadastro concluído!');
-                const docRef=doc(db, "users", user.uid); //cria uma referência no banco de dados (firestore)
+                const docRef=doc(db, "ongs", user.uid); //cria uma referência no banco de dados (firestore)
                 setDoc(docRef, userData)
                     .then (()=>{
-                        window.location.href='perfil.html'; //envia para cá após o clique
+                        window.location.href='../perfil/perfil.html'; //envia para cá após o clique
                     })
                     .catch((error)=>{ //identifica um erro do banco de dados
                         console.error('Algo deu errado.', error);
