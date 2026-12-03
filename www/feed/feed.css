@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Tienne:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Taviraj:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Telex&family=Tienne:wght@400;700;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Taviraj:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Telex&family=Tienne:wght@400;700;900&family=Twinkle+Star&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sofia&family=Taviraj:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Telex&family=Tienne:wght@400;700;900&family=Twinkle+Star&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+
+}
+
+#main {
+    display: flex; /* organiza os elemento filhos dentro de uma caixa flexível */
+    flex-direction: column;
+    width: 100%; /* espaço na tela */
+    max-width: 372px; /* Largura W */
+    min-height: 722px; /* Altura H */
+    background-color: #FAF9F6;
+    font-size: 14px;
+    font-family: 'Telex', serif;
+}
+
+#cor {
+    background-color: #e3799b;
+    width: 100%;
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 12px; /* espaçamento interno do elemento */
+}
+
+#titulo {
+    font-family: 'twinkle star', serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: #f2f0ef;
+    text-align: center;
+    letter-spacing: 3px;
+    padding-left: 3px;
+    line-height: 1.1; /* altura da linha de texto */
+}
+
+input {
+    width: 100%; /* espaço na tela */
+    height: 42px; /* Altura H */
+    margin: 5px 0;
+    padding: 10px 10px; /* Espaçamento interno (topo/baixo e esquerda/direita) */
+    border-radius: 10px; /* Arredondamento */
+    border: none;
+    outline: none;
+    background-color: #f2f0ef;
+}
+
+input::placeholder {
+    color: #808080;
+    font-size: 11px;
+    font-family: 'taviraj', serif;
+}
+
+.nome {
+    font-size: 18px;
+    text-align: center;
+    color: #000000;
+    font-family: 'sofia', serif;  
+}
+
+p {
+    font-size: 14px;
+    font-family: 'telex', sans-serif;
+    color: #000000;
+    line-height: 2.1;  
+}
+
+.urgente {
+    color: #ff6347;
+}
+
+.algumas {
+    color: #2e8b57;
+}
+
+.voluntario {
+    color: #9370db;
+}
+
+.cards {
+    background-color: #f2f0ef;
+    width: 100%;
+    max-width: 355px; 
+    min-height: 225px; /* altura mínima, ambientes que podem crescer */
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin: 12px auto 16px;
+}
+
+.mensagem {
+  margin-left: auto; 
+  display: block;  
+  background-color: transparent;
+  padding: 4px; 
+  font-size: 18px;
+}
+
+#telas {
+    margin-top: auto;
+    background-color: #e3799b;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    min-height: 46px;
+    padding: 8px 16px;
+}
+
+button {
+    background-color: #66cdaa;
+    color: #000000;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 16px;
+    padding: 6px 16px;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap; 
+}
