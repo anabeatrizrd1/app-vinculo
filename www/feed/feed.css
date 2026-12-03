@@ -50,9 +50,10 @@ body {
 }
 
 input {
-    width: 100%; /* espaço na tela */
+    width: 100%;
+    max-width: 355px;
     height: 42px; /* Altura H */
-    margin: 5px 0;
+    margin: 10px auto 2px;
     padding: 10px 10px; /* Espaçamento interno (topo/baixo e esquerda/direita) */
     border-radius: 10px; /* Arredondamento */
     border: none;
@@ -99,12 +100,15 @@ p {
     min-height: 225px; /* altura mínima, ambientes que podem crescer */
     border-radius: 10px;
     padding: 14px 16px;
-    margin: 12px auto 16px;
+    margin: 25px auto;
+    display: flex; 
+    flex-direction: column;
 }
 
 .mensagem {
   margin-left: auto; 
-  display: block;  
+  margin-top: auto;
+  display: block; 
   background-color: transparent;
   padding: 4px; 
   font-size: 18px;
