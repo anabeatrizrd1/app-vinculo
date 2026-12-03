@@ -7,19 +7,21 @@ async function cardOngs() {
 
     try {
     const snapshot =  await getDocs (collection(db,"ongs"));
-    ongsLogadas.innerHTML = '';
+    ongsLogadas.innerHTML = ''; // limpa a caixa antes de colocar cards novos, para não duplicar
     snapshot.forEach(doc => { //
         const dados = doc.data();
         const cards = document.createElement('div')
         cards.classList.add('cards');
-        
-        cards.innerHTML = `
-          <p class="nome"> ${dados.nomeOng}</p>
-            <p class="local">Endereço: ${dados.localOng} </p> 
-            <p><span class="urgente">Urgente: ${dados.maiorNecess}</span> </p>
-            <p><span class="algumas">Algumas Unidades: ${dados.medioNecess || " "}</span> </p>
-            <p><span class="voluntario">Voluntário: ${dados.baixoNecess || " "}</span></p>
-            <button class="mensagem">💬 ${dados.contact}</button>  
+
+        // cards a partir das informações individuais das ongs (logo abaixo)
+        cards.innerHTML = ` 
+          <p class="nome"> ${dados.nomeOng || ''}</p>
+            <p class="local">Endereço: ${dados.localOng || ''} </p> 
+            <p class="recursos">Doações necessárias:</p>
+            <p><span class="urgente">Urgente: </span> ${dados.maiorNecess || ''} </p>
+            <p><span class="algumas">Algumas Unidades: </span> ${dados.medioNecess || " "} </p>
+            <p><span class="voluntario">Voluntário: </span>  ${dados.baixoNecess || " "} </p>
+            <button class="mensagem">💬</button>
         `
         ongsLogadas.appendChild(cards);
         console.log(doc.id, dados)

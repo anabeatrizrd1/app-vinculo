@@ -22,7 +22,7 @@ body {
     flex-direction: column;
     width: 100%; /* espaço na tela */
     max-width: 372px; /* Largura W */
-    min-height: 722px; /* Altura H */
+    min-height: 100vh; /* Altura H */
     background-color: #FAF9F6;
     font-size: 14px;
     font-family: 'Telex', serif;
