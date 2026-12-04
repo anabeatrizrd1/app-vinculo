@@ -10,12 +10,23 @@
         </div>
         <input type="text" id="pesquisar" placeholder="Pesquisar ONGs, itens de doação..."> 
         <input type="text" id="endereco" placeholder=" Pesquisar bairros, cidades"> 
+
         <div id="cardOngs"></div>
 
         <div id="telas">
             <button type="button" class="feed">ONGs e Doações</button>
             <button type="button" class="confirmarDados">Cadastre-se</button>
-        </div>
     </main>
+    <div class="overlay">
+        <div class="abaOng">
+            <button type="button" id="fecharAba">X</button>
+            <h2 class="inst"></h2>
+            <p id="avisoCopia"></p>
+            <label id="cont">Contato</label> <button type="button" id="copiar">🗐</button>
+            <p class="aba"></p>
+            <label id="sobre">Quem somos</label>
+            <p class="aba"></p>
+        </div>
+        </div>
 </body>
 <script type="module" src="feed.js"></script>
