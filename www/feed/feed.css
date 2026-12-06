@@ -238,3 +238,14 @@ label {
 .aba {
    overflow-y: auto; 
 }
+
+#carregamento {
+    z-index: 9999;
+    position: fixed;
+    inset: 0; /* igual a top: 0; left: 0; width: 100vw; height: 100vh*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.4s ease;
+}

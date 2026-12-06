@@ -127,6 +127,14 @@ onAuthStateChanged(auth, async (user) => {
     if (docSnap.exists()) {
         cadastro.textContent = "Perfil";
         botao2 ='../perfil/perfil.html';
+        const dadosOng = docSnap.data();
+        const trintaDias = 30 * 24 * 60 * 60 * 1000;
+        const tempoPassado = Date.now() - (dadosOng.ultimoFeedback || 0);
+
+    if ( tempoPassado >= trintaDias && !sessionStorage.getItem('adiouFeedback')) { //!sessionStorage.getItem verifica se o usuário não clicou no botão de fechar a aba de feedback
+        window.location.href = '../feedback/back.html';
+        return;
+    }
     }}
 });
 cardOngs();
