@@ -65,6 +65,7 @@ botaoConfirmar.addEventListener('click', (event)=>{ //evento para o clique do bo
                 const user=userCredencial.user;
                 const userData={
                     email: email,
+                    ultimoFeedback: Date.now()
                 };
                 mostrarMensagem('Cadastro concluído!');
                 const docRef=doc(db, "ongs", user.uid); //cria uma referência no banco de dados (firestore)
@@ -87,11 +88,10 @@ botaoConfirmar.addEventListener('click', (event)=>{ //evento para o clique do bo
     } else { // else = login
         signInWithEmailAndPassword(auth, email, password) //loga um usuário de acordo com o email e senha
           .then((userCredencial)=>{
-              window.location.href='../perfil/perfil.html';  // envia o usurio para o perfil
+              window.location.href="../perfil/perfil.js";  // envia o usurio para o perfil
           })
           .catch((error)=>{
             mostrarMensagem("E-mail ou senha incorretos!");
           });
     }
 });
-

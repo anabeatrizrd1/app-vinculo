@@ -32,7 +32,7 @@ let todasOngs = [];
 function verificarCarregamento () {
 
     if (authPronto && cardsProntos && tempoMinimoCarregamento) {
-        inicio.classList.add('oculto'); //
+        inicio.classList.add('oculto'); // aplica a classe oculto no elemento html
         sessionStorage.setItem('appIniciado', 'true');
     }
 }
@@ -148,18 +148,22 @@ onAuthStateChanged(auth, async (user) => {
         const docRef = doc(db, "ongs", user.uid);
         const docSnap = await getDoc(docRef);
 
-    if (docSnap.exists()) {
-        cadastro.textContent = "Perfil";
-        botao2 ='../perfil/perfil.html';
-        const dadosOng = docSnap.data();
-        const trintaDias = 30 * 24 * 60 * 60 * 1000;
-        const tempoPassado = Date.now() - (dadosOng.ultimoFeedback || 0);
+        if (docSnap.exists()) {
+            cadastro.textContent = "Perfil";
+            botao2 ='../perfil/perfil.html';
+            const dadosOng = docSnap.data();
 
-    if ( tempoPassado >= trintaDias && !sessionStorage.getItem('adiouFeedback')) { //!sessionStorage.getItem verifica se o usuário não clicou no botão de fechar a aba de feedback
-        window.location.href = '../feedback/back.html';
-        return;
+            if (dadosOng.ultimoFeedback) {
+                const trintaDias = 30 * 24 * 60 * 60 * 1000;
+                const tempoPassado = Date.now() - dadosOng.ultimoFeedback;
+
+                if ( tempoPassado >= trintaDias && !sessionStorage.getItem('adiouFeedback')) { //!sessionStorage.getItem verifica se o usuário não clicou no botão de fechar a aba de feedback
+                    window.location.href = '../feedback/back.html';
+                    return;
+                }
+            }
+        }                
     }
-    }}
     authPronto = true;
     verificarCarregamento();
 });

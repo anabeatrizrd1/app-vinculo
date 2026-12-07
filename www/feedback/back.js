@@ -50,6 +50,3 @@ enviar.addEventListener('click', async (event) => {
        mostrarAviso('Algo deu errado, tente novamente.', 'aviso-erro');
     }
 });
-
-
-

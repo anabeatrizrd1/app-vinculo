@@ -104,7 +104,3 @@ geral.addEventListener("click", async (event) => {
     event.preventDefault();
     window.location.href='../feed/feed.html';
 });
-
-
-
-
