@@ -14,8 +14,28 @@ const copiar = document.getElementById("copiar");
 const fechar = document.getElementById("fecharAba");
 const cadastro = document.querySelector('.confirmarDados');
 const ongs = document.querySelector('.feed');
+const inicio = document.getElementById("carregamento");
 
+    if (sessionStorage.getItem('appIniciado')) {
+        inicio.style.display = 'none';
+    }
+
+let authPronto =false; // vigia se o banco já conferiu se existe ong logada no dispositivo
+let cardsProntos =false; // vigia se os cards das ongs cadastradas já carregou
+let tempoMinimoCarregamento = false;
+setTimeout (() => {
+    tempoMinimoCarregamento = true;
+    verificarCarregamento();
+}, 1500);
 let todasOngs = [];
+
+function verificarCarregamento () {
+
+    if (authPronto && cardsProntos && tempoMinimoCarregamento) {
+        inicio.classList.add('oculto'); //
+        sessionStorage.setItem('appIniciado', 'true');
+    }
+}
 
 async function cardOngs() {
 
@@ -24,8 +44,12 @@ async function cardOngs() {
     todasOngs = []; // limpa a variável
     snapshot.forEach(doc => { todasOngs.push(doc.data()); }); //pega o objeto dos documentos salvos no banco e salva na memória
     renderizarCards(todasOngs); //chama a função
+
     } catch (erro) {
         console.error('Erro ao carregar ONG', erro);
+    } finally {
+        cardsProntos = true; 
+        verificarCarregamento();
     }
 }
 
@@ -136,5 +160,7 @@ onAuthStateChanged(auth, async (user) => {
         return;
     }
     }}
+    authPronto = true;
+    verificarCarregamento();
 });
 cardOngs();

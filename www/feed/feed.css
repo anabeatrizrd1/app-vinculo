@@ -248,4 +248,24 @@ label {
     align-items: center;
     justify-content: center;
     transition: opacity 0.4s ease;
+    background-color: #fff3de;
+}
+
+#carregamento.oculto {
+    opacity: 0;
+    pointer-events: none;
+}
+
+#carregamentoImg {
+    width: 250px;
+    max-width: 50%;
+    height: auto;
+    animation: pulsar 1.5s infinite ease-in-out;
+}
+
+@keyframes pulsar {
+    0%, 100% {
+    transform: scale(1); }
+    50% {
+    transform: scale(1.06); }
 }
