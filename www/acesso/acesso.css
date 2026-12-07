@@ -17,8 +17,9 @@ body {
 }
 
 .cadastrar-ong { /*ponto na frente para classes */
+    position: relative;
     width: 100%; /* espaço na tela */
-    max-width: 379px; /* Largura W */
+    box-sizing: border-box;
     min-height: 351px; /* Altura H */
     padding: 24px 28px; /* Espaçamento interno (topo/baixo e esquerda/direita) */
     border-radius: 21px; /* Arredondamento */
@@ -93,4 +94,12 @@ label {
     margin: 10px;
     font-size: 14px;
     font-family: 'Taviraj', serif;
+}
+
+#fecharAcesso {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    background-color: #FAF9F6;
+    border: none;
 }

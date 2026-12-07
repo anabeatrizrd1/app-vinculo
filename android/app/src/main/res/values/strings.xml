@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Vínculo</string>
+    <string name="title_activity_main">Vínculo</string>
+    <string name="package_name">com.vinculo.app</string>
+    <string name="custom_url_scheme">com.vinculo.app</string>
+</resources>

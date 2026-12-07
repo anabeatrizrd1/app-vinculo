@@ -15,17 +15,21 @@ body {
     justify-content: center;
     overflow-x: hidden; /* bloqueia  rolagem horizontal */
     min-height: 100vh;
+    margin: 0; 
+    padding: 0;
 }
 
 #main {
     display: flex; /* organiza os elemento filhos dentro de uma caixa flexível */
     flex-direction: column;
-    width: 100%; /* espaço na tela */
-    max-width: 372px; /* Largura W */
+    width: 100%;
+    box-sizing: border-box;
     min-height: 100vh; /* Altura H */
     background-color: #FAF9F6;
     padding-top: 40px;
     padding-bottom: 40px;
+    padding-left: 16px;
+    padding-right: 16px;
     font-size: 14px;
     font-family: 'Telex', serif;
 }
@@ -33,7 +37,7 @@ body {
 #cor {
     background-color: #e3799b;
     width: 100%;
-    max-width: 372px;
+    box-sizing: border-box;
     min-height: 46px;
     left: 50%;
     transform: translateX(-50%);
@@ -58,7 +62,7 @@ body {
 
 input {
     width: 100%;
-    max-width: 355px;
+    box-sizing: border-box;
     height: 42px; /* Altura H */
     margin: 10px auto 2px;
     padding: 10px 10px; /* Espaçamento interno (topo/baixo e esquerda/direita) */
@@ -103,7 +107,7 @@ p {
 .cards {
     background-color: #f2f0ef;
     width: 100%;
-    max-width: 355px; 
+    box-sizing: border-box;
     min-height: 225px; /* altura mínima, ambientes que podem crescer */
     border-radius: 10px;
     padding: 14px 16px;
@@ -129,7 +133,7 @@ p {
     align-items: center;
     gap: 20px;
     width: 100%;
-    max-width: 372px;
+    box-sizing: border-box;
     left: 50%;
     transform: translateX(-50%);
     min-height: 46px;

@@ -9,6 +9,7 @@ const botaoConfirmar = document.querySelector(".confirmar-cadastro");
 const linkLogin = document.querySelector(".alterar-login");
 const mensagemCadastro = document.querySelector(".mensagemCadastro");
 const linkSenha = document.querySelector("#esqueci-senha");
+const fechar = document.getElementById("fecharAcesso");
 
 linkSenha.addEventListener("click", (event) => {
     event.preventDefault();
@@ -88,10 +89,15 @@ botaoConfirmar.addEventListener('click', (event)=>{ //evento para o clique do bo
     } else { // else = login
         signInWithEmailAndPassword(auth, email, password) //loga um usuário de acordo com o email e senha
           .then((userCredencial)=>{
-              window.location.href="../perfil/perfil.js";  // envia o usurio para o perfil
+              window.location.href="../perfil/perfil.html";  // envia o usurio para o perfil
           })
           .catch((error)=>{
             mostrarMensagem("E-mail ou senha incorretos!");
           });
     }
+});
+
+fechar.addEventListener("click", async (event) => {
+    event.preventDefault();
+    window.location.href='../feed/feed.html';
 });

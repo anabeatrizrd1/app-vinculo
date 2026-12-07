@@ -26,14 +26,13 @@ let tempoMinimoCarregamento = false;
 setTimeout (() => {
     tempoMinimoCarregamento = true;
     verificarCarregamento();
-}, 1500);
+}, 1200);
 let todasOngs = [];
 
 function verificarCarregamento () {
 
     if (authPronto && cardsProntos && tempoMinimoCarregamento) {
         inicio.classList.add('oculto'); // aplica a classe oculto no elemento html
-        sessionStorage.setItem('appIniciado', 'true');
     }
 }
 
